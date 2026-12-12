@@ -104,8 +104,8 @@ read pieces of a story that is never fully explained — and decide whether you 
 ### Run
 
 ```bash
-git clone https://github.com/<your-username>/dreamcore.git
-cd dreamcore
+git clone https://github.com/Zhansaaya/Dreamcore-The-World-Between-Dreams.git
+cd Dreamcore-The-World-Between-Dreams
 npm install
 npm run play        # builds the game and opens it at http://localhost:4173
 ```
